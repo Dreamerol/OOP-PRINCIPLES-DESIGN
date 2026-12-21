@@ -19,13 +19,6 @@
 
 
 
-<br>
-
-
-
-
-
-
 
 <a href="https://github.com/Dreamerol/AI-STUDIO" target="_blank">
   <img
@@ -40,14 +33,6 @@
 
 
 <br>
-
-<br>
-
-<br>
-
-
-
-
 
 
 
@@ -175,10 +160,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 <br>
-
-
-
-
 
 
 
